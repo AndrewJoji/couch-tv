@@ -7,6 +7,6 @@
 # installs them in a separate step and only bundles the bridge when that step worked.
 -r ../bridge/requirements.txt
 # the same versions as requirements.txt: 49 and newer have no Intel Mac build
-cryptography==48.0.1
+cryptography==50.0.0
 rumps==0.4.0; sys_platform == "darwin"
 pystray==0.19.5; sys_platform != "darwin"
